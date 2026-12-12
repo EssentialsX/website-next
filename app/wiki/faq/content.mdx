@@ -92,8 +92,8 @@ To add EssentialsX to your build system, you should use the following artifacts:
 
 | Type           | Group ID        | Artifact ID | Version         |
 | :------------- | :-------------- | :---------- | :-------------- |
-| Latest release | net.essentialsx | EssentialsX | 2.19.0          |
-| Snapshots      | net.essentialsx | EssentialsX | 2.19.1-SNAPSHOT |
+| Latest release | net.essentialsx | EssentialsX | 2.21.2          |
+| Snapshots      | net.essentialsx | EssentialsX | 2.21.1-SNAPSHOT |
 | Older releases | net.ess3        | EssentialsX | 2.18.2          |
 
 Note: up until 2.18.2, EssentialsX used the net.ess3 group ID, but starting with 2.19.0 snapshots, the group ID is now net.essentialsx. When updating your plugin, make sure you use the correct group ID.
@@ -113,7 +113,7 @@ Under `repositories` in your `pom.xml`, you need to add a new `repository` for t
     </repository>
     <repository>
         <id>paper-repo</id>
-        <url>https://papermc.io/repo/repository/maven-public/</url>
+        <url>https://repo.papermc.io/repository/maven-public/</url>
     </repository>
 </repositories>
 ```
@@ -126,7 +126,7 @@ Next, add EssentialsX as a `dependency` under `dependencies`:
     <dependency>
         <groupId>net.essentialsx</groupId>
         <artifactId>EssentialsX</artifactId>
-        <version>2.19.0</version>
+        <version>2.21.2</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -148,7 +148,7 @@ repositories {
     }
     maven {
         name "papermc"
-        url "https://papermc.io/repo/repository/maven-public/"
+        url "https://repo.papermc.io/repository/maven-public/"
     }
 }
 ```
@@ -158,7 +158,7 @@ Next, add the dependency as a `compileOnly` dependency:
 ```groovy
 dependencies {
     ...
-    compileOnly 'net.essentialsx:EssentialsX:2.19.0'
+    compileOnly 'net.essentialsx:EssentialsX:2.21.2'
 }
 ```
 
@@ -179,7 +179,7 @@ Under `repositories` in your `pom.xml`, you need to add a new `repository` for t
     </repository>
     <repository>
         <id>paper-repo</id>
-        <url>https://papermc.io/repo/repository/maven-public/</url>
+        <url>https://repo.papermc.io/repository/maven-public/</url>
     </repository>
 </repositories>
 ```
@@ -192,7 +192,7 @@ Next, add EssentialsX as a `dependency` under `dependencies`:
     <dependency>
         <groupId>net.essentialsx</groupId>
         <artifactId>EssentialsX</artifactId>
-        <version>2.19.1-SNAPSHOT</version>
+        <version>2.22.1-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -214,7 +214,7 @@ repositories {
     }
     maven {
         name "papermc"
-        url "https://papermc.io/repo/repository/maven-public/"
+        url "https://repo.papermc.io/repository/maven-public/"
     }
 }
 ```
@@ -224,7 +224,7 @@ Next, add the dependency as a `compileOnly` dependency:
 ```groovy
 dependencies {
     ...
-    compileOnly 'net.essentialsx:EssentialsX:2.19.1-SNAPSHOT'
+    compileOnly 'net.essentialsx:EssentialsX:2.22.1-SNAPSHOT'
 }
 ```
 
