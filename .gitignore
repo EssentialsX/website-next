@@ -31,3 +31,6 @@ next-env.d.ts
 
 # clouflare
 .wrangler
+
+# macOS
+.DS_Store

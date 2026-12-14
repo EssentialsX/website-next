@@ -11,6 +11,7 @@
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
+    "types": ["node", "mdx", "bun"],
     "jsx": "react-jsx",
     "incremental": true,
     "plugins": [

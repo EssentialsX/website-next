@@ -3,6 +3,7 @@ import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
   pageExtensions: ['ts', 'tsx', 'mdx', 'md'],
+  agentRules: false,
   redirects: async () => [
     {
       source: '/community.html',
