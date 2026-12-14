@@ -1,3 +1,9 @@
+import {
+  GradleSnippet,
+  MavenSnippet,
+  MavenVersion,
+} from '@/components/maven-version';
+
 # Common issues with EssentialsX
 
 ## Signs don't work
@@ -90,11 +96,11 @@ Releases are hosted on the Maven repo at `https://repo.essentialsx.net/releases/
 
 To add EssentialsX to your build system, you should use the following artifacts:
 
-| Type           | Group ID        | Artifact ID | Version         |
-| :------------- | :-------------- | :---------- | :-------------- |
-| Latest release | net.essentialsx | EssentialsX | 2.19.0          |
-| Snapshots      | net.essentialsx | EssentialsX | 2.19.1-SNAPSHOT |
-| Older releases | net.ess3        | EssentialsX | 2.18.2          |
+| Type           | Group ID        | Artifact ID | Version                              |
+| :------------- | :-------------- | :---------- | :----------------------------------- |
+| Latest release | net.essentialsx | EssentialsX | <MavenVersion channel='releases' />  |
+| Snapshots      | net.essentialsx | EssentialsX | <MavenVersion channel='snapshots' /> |
+| Older releases | net.ess3        | EssentialsX | 2.18.2                               |
 
 Note: up until 2.18.2, EssentialsX used the net.ess3 group ID, but starting with 2.19.0 snapshots, the group ID is now net.essentialsx. When updating your plugin, make sure you use the correct group ID.
 
@@ -120,17 +126,7 @@ Under `repositories` in your `pom.xml`, you need to add a new `repository` for t
 
 Next, add EssentialsX as a `dependency` under `dependencies`:
 
-```xml
-<dependencies>
-    ...
-    <dependency>
-        <groupId>net.essentialsx</groupId>
-        <artifactId>EssentialsX</artifactId>
-        <version>2.19.0</version>
-        <scope>provided</scope>
-    </dependency>
-</dependencies>
-```
+<MavenSnippet channel='releases' />
 
 Make sure the dependency is `provided` - you don't want to include the whole of EssentialsX inside your plugin.
 
@@ -155,12 +151,7 @@ repositories {
 
 Next, add the dependency as a `compileOnly` dependency:
 
-```groovy
-dependencies {
-    ...
-    compileOnly 'net.essentialsx:EssentialsX:2.19.0'
-}
-```
+<GradleSnippet channel='releases' />
 
 You should now be able to build against EssentialsX's API in your IDE.
 
@@ -186,17 +177,7 @@ Under `repositories` in your `pom.xml`, you need to add a new `repository` for t
 
 Next, add EssentialsX as a `dependency` under `dependencies`:
 
-```xml
-<dependencies>
-    ...
-    <dependency>
-        <groupId>net.essentialsx</groupId>
-        <artifactId>EssentialsX</artifactId>
-        <version>2.19.1-SNAPSHOT</version>
-        <scope>provided</scope>
-    </dependency>
-</dependencies>
-```
+<MavenSnippet channel='snapshots' />
 
 Make sure the dependency is `provided` - you don't want to include the whole of EssentialsX inside your plugin.
 
@@ -221,11 +202,6 @@ repositories {
 
 Next, add the dependency as a `compileOnly` dependency:
 
-```groovy
-dependencies {
-    ...
-    compileOnly 'net.essentialsx:EssentialsX:2.19.1-SNAPSHOT'
-}
-```
+<GradleSnippet channel='snapshots' />
 
 You should now be able to build against EssentialsX's API in your IDE.
